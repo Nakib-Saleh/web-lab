@@ -1,0 +1,609 @@
+{
+  "info": {
+    "_postman_id": "f7575a15-82b2-4bc6-be60-eb489efbea46",
+    "name": "220041220_Lab4",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51192474"
+  },
+  "item": [
+    {
+      "name": "create new user",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "name",
+              "value": "Nakib Saleh",
+              "type": "text",
+              "id": 22
+            },
+            {
+              "key": "location",
+              "value": "Dhaka",
+              "type": "text",
+              "id": 23
+            },
+            {
+              "key": "householdSize",
+              "value": "5",
+              "type": "text",
+              "id": 24
+            },
+            {
+              "key": "dietaryPreferences",
+              "value": "halal",
+              "type": "text",
+              "id": 25
+            },
+            {
+              "key": "dietaryPreferences",
+              "value": "low-carb",
+              "type": "text",
+              "id": 26
+            },
+            {
+              "key": "dietaryRestrictions",
+              "value": "pork",
+              "type": "text",
+              "id": 27
+            },
+            {
+              "key": "dietaryRestrictions",
+              "value": "shellfish",
+              "type": "text",
+              "id": 28
+            },
+            {
+              "key": "height",
+              "value": "180",
+              "type": "text",
+              "id": 29
+            },
+            {
+              "key": "weight",
+              "value": "75",
+              "type": "text",
+              "id": 30
+            },
+            {
+              "key": "age",
+              "value": "23",
+              "type": "text",
+              "id": 31
+            },
+            {
+              "key": "profileImage",
+              "type": "file",
+              "id": 32,
+              "fileUploadError": "",
+              "src": [
+                "c:\\Users\\nakib\\Downloads\\profile.jpg"
+              ]
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3001/api/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "api",
+            "users"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "create new user",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "Nakib Saleh",
+                  "type": "text"
+                },
+                {
+                  "key": "location",
+                  "value": "Dhaka",
+                  "type": "text"
+                },
+                {
+                  "key": "householdSize",
+                  "value": "5",
+                  "type": "text"
+                },
+                {
+                  "key": "dietaryPreferences",
+                  "value": "halal",
+                  "type": "text"
+                },
+                {
+                  "key": "dietaryPreferences",
+                  "value": "low-carb",
+                  "type": "text"
+                },
+                {
+                  "key": "dietaryRestrictions",
+                  "value": "pork",
+                  "type": "text"
+                },
+                {
+                  "key": "dietaryRestrictions",
+                  "value": "shellfish",
+                  "type": "text"
+                },
+                {
+                  "key": "height",
+                  "value": "180",
+                  "type": "text"
+                },
+                {
+                  "key": "weight",
+                  "value": "75",
+                  "type": "text"
+                },
+                {
+                  "key": "age",
+                  "value": "23",
+                  "type": "text"
+                },
+                {
+                  "key": "profileImage",
+                  "type": "file",
+                  "fileUploadError": "",
+                  "src": "/C:/Users/nakib/Downloads/profile.jpg"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:3001/api/users",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3001",
+              "path": [
+                "api",
+                "users"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "281"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"119-TueceIWtAQZJ9NJkqFGaOB4Z5FI\""
+            },
+            {
+              "key": "Date",
+              "value": "Sun, 01 Feb 2026 15:44:45 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"name\": \"Nakib Saleh\",\n    \"location\": \"Dhaka\",\n    \"householdSize\": 5,\n    \"dietaryPreferences\": [\n        \"halal\",\n        \"low-carb\"\n    ],\n    \"dietaryRestrictions\": [\n        \"pork\",\n        \"shellfish\"\n    ],\n    \"height\": 180,\n    \"weight\": 75,\n    \"age\": 23,\n    \"profileImage\": {\n        \"url\": \"/uploads/1769960685000-193982572.jpg\"\n    },\n    \"_id\": \"697f74edc66ca78ce860eba5\",\n    \"__v\": 0\n}"
+        }
+      ]
+    },
+    {
+      "name": "Detect Forgotten Items",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": [
+        {
+          "name": "Detect Forgotten Items",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3001/api/waste/forgotten",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3001",
+              "path": [
+                "api",
+                "waste",
+                "forgotten"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "318"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"13e-HcU8v+CV72NayGSW9h8rVtCW6II\""
+            },
+            {
+              "key": "Date",
+              "value": "Sun, 01 Feb 2026 15:46:41 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"Forgotten items detected and logged\",\n    \"count\": 1,\n    \"items\": [\n        {\n            \"_id\": \"697f5f4db57364b5e4ee47dc\",\n            \"name\": \"Milk\",\n            \"category\": \"dairy\",\n            \"quantity\": 2,\n            \"unit\": \"litre\",\n            \"purchaseDate\": \"2026-01-22T14:12:29.019Z\",\n            \"expiryDate\": \"2026-01-30T14:12:29.019Z\",\n            \"storageType\": \"fridge\",\n            \"consumptionCount\": 0,\n            \"status\": \"expired\",\n            \"__v\": 0\n        }\n    ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get Donation Suggestions",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "Get Donation Suggestions",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3001/api/waste/donations",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3001",
+              "path": [
+                "api",
+                "waste",
+                "donations"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "313"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"139-eFu+aUTZBvQDa6br21G3YgJkEqQ\""
+            },
+            {
+              "key": "Date",
+              "value": "Sun, 01 Feb 2026 15:47:39 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"Items suggested for donation\",\n    \"count\": 1,\n    \"items\": [\n        {\n            \"_id\": \"697f5f4db57364b5e4ee47de\",\n            \"name\": \"Yogurt\",\n            \"category\": \"dairy\",\n            \"quantity\": 3,\n            \"unit\": \"pcs\",\n            \"purchaseDate\": \"2026-01-27T14:12:29.019Z\",\n            \"expiryDate\": \"2026-02-02T14:12:29.019Z\",\n            \"storageType\": \"fridge\",\n            \"consumptionCount\": 1,\n            \"status\": \"available\",\n            \"__v\": 0\n        }\n    ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "Mark Item as Donated",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "Mark Item as Donated",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3001/api/waste/donate/697f5f4db57364b5e4ee47de",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3001",
+              "path": [
+                "api",
+                "waste",
+                "donate",
+                "697f5f4db57364b5e4ee47de"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "292"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"124-QG/sGmqvca8wtfULKv4tr7yESNE\""
+            },
+            {
+              "key": "Date",
+              "value": "Sun, 01 Feb 2026 15:59:18 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"Item marked as donated\",\n    \"item\": {\n        \"_id\": \"697f5f4db57364b5e4ee47de\",\n        \"name\": \"Yogurt\",\n        \"category\": \"dairy\",\n        \"quantity\": 3,\n        \"unit\": \"pcs\",\n        \"purchaseDate\": \"2026-01-27T14:12:29.019Z\",\n        \"expiryDate\": \"2026-02-02T14:12:29.019Z\",\n        \"storageType\": \"fridge\",\n        \"consumptionCount\": 1,\n        \"status\": \"donated\",\n        \"__v\": 0\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get Waste Logs",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "Get Waste Logs",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3001/api/waste/logs",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3001",
+              "path": [
+                "api",
+                "waste",
+                "logs"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "381"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"17d-HgiZi80VSCCRBiP0bUUDwCNpZF0\""
+            },
+            {
+              "key": "Date",
+              "value": "Sun, 01 Feb 2026 16:04:22 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n    {\n        \"_id\": \"697f7561c66ca78ce860eba9\",\n        \"groceryItem\": {\n            \"_id\": \"697f5f4db57364b5e4ee47dc\",\n            \"name\": \"Milk\",\n            \"category\": \"dairy\",\n            \"quantity\": 2,\n            \"unit\": \"litre\",\n            \"purchaseDate\": \"2026-01-22T14:12:29.019Z\",\n            \"expiryDate\": \"2026-01-30T14:12:29.019Z\",\n            \"storageType\": \"fridge\",\n            \"consumptionCount\": 0,\n            \"status\": \"expired\",\n            \"__v\": 0\n        },\n        \"wastedQuantity\": 2,\n        \"reason\": \"forgotten\",\n        \"date\": \"2026-02-01T15:46:41.787Z\",\n        \"__v\": 0\n    }\n]"
+        }
+      ]
+    },
+    {
+      "name": "Generate Daily Meal Plan",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "Generate Daily Meal Plan",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3001/api/mealplan/697f5f4cb57364b5e4ee47c4",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3001",
+              "path": [
+                "api",
+                "mealplan",
+                "697f5f4cb57364b5e4ee47c4"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "3243"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"cab-h3abRtR5tLgflbISSfM/oywSIOI\""
+            },
+            {
+              "key": "Date",
+              "value": "Sun, 01 Feb 2026 16:05:49 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"Daily meal plan generated\",\n    \"user\": \"Nakib Ahmed\",\n    \"dailyCalorieTarget\": 2337,\n    \"totalCaloriesPlanned\": 956,\n    \"metCalorieTarget\": false,\n    \"calorieDistribution\": {\n        \"breakfast\": 584,\n        \"lunch\": 818,\n        \"dinner\": 701,\n        \"snack\": 234\n    },\n    \"meals\": [\n        {\n            \"_id\": \"697f79dce6c8152d18d9a288\",\n            \"name\": \"Breakfast Plan\",\n            \"ingredients\": [\n                {\n                    \"_id\": \"697f5f4db57364b5e4ee47ea\",\n                    \"name\": \"Bread\",\n                    \"category\": \"grain\",\n                    \"quantity\": 0,\n                    \"unit\": \"pcs\",\n                    \"purchaseDate\": \"2026-02-01T14:12:29.171Z\",\n                    \"expiryDate\": \"2026-02-06T14:12:29.019Z\",\n                    \"storageType\": \"pantry\",\n                    \"consumptionCount\": 1,\n                    \"status\": \"consumed\",\n                    \"__v\": 0\n                },\n                {\n                    \"_id\": \"697f5f4db57364b5e4ee47e0\",\n                    \"name\": \"Chicken Breast\",\n                    \"category\": \"meat\",\n                    \"quantity\": 499,\n                    \"unit\": \"g\",\n                    \"purchaseDate\": \"2026-01-25T14:12:29.019Z\",\n                    \"expiryDate\": \"2026-02-02T14:12:29.019Z\",\n                    \"storageType\": \"freezer\",\n                    \"consumptionCount\": 1,\n                    \"status\": \"available\",\n                    \"__v\": 0\n                },\n                {\n                    \"_id\": \"697f5f4db57364b5e4ee47e4\",\n                    \"name\": \"Eggs\",\n                    \"category\": \"dairy\",\n                    \"quantity\": 11,\n                    \"unit\": \"pcs\",\n                    \"purchaseDate\": \"2026-02-01T14:12:29.171Z\",\n                    \"expiryDate\": \"2026-02-15T14:12:29.019Z\",\n                    \"storageType\": \"fridge\",\n                    \"consumptionCount\": 1,\n                    \"status\": \"available\",\n                    \"__v\": 0\n                }\n            ],\n            \"mealType\": \"breakfast\",\n            \"plannedDate\": \"2026-02-01T16:05:48.261Z\",\n            \"totalCalories\": 585,\n            \"cooked\": false,\n            \"__v\": 0\n        },\n        {\n            \"_id\": \"697f79dde6c8152d18d9a28f\",\n            \"name\": \"Lunch Plan\",\n            \"ingredients\": [\n                {\n                    \"_id\": \"697f5f4db57364b5e4ee47e2\",\n                    \"name\": \"Rice\",\n                    \"category\": \"grain\",\n                    \"quantity\": 4,\n                    \"unit\": \"kg\",\n                    \"purchaseDate\": \"2026-02-01T14:12:29.171Z\",\n                    \"expiryDate\": \"2026-03-03T14:12:29.019Z\",\n                    \"storageType\": \"pantry\",\n                    \"consumptionCount\": 1,\n                    \"status\": \"available\",\n                    \"__v\": 0\n                },\n                {\n                    \"_id\": \"697f5f4db57364b5e4ee47e8\",\n                    \"name\": \"Banana\",\n                    \"category\": \"fruit\",\n                    \"quantity\": 4,\n                    \"unit\": \"pcs\",\n                    \"purchaseDate\": \"2026-02-01T14:12:29.171Z\",\n                    \"expiryDate\": \"2026-02-06T14:12:29.019Z\",\n                    \"storageType\": \"pantry\",\n                    \"consumptionCount\": 1,\n                    \"status\": \"available\",\n                    \"__v\": 0\n                },\n                {\n                    \"_id\": \"697f5f4db57364b5e4ee47ee\",\n                    \"name\": \"Potato\",\n                    \"category\": \"vegetable\",\n                    \"quantity\": 9,\n                    \"unit\": \"pcs\",\n                    \"purchaseDate\": \"2026-02-01T14:12:29.171Z\",\n                    \"expiryDate\": \"2026-02-21T14:12:29.019Z\",\n                    \"storageType\": \"pantry\",\n                    \"consumptionCount\": 1,\n                    \"status\": \"available\",\n                    \"__v\": 0\n                },\n                {\n                    \"_id\": \"697f5f4db57364b5e4ee47e6\",\n                    \"name\": \"Apple\",\n                    \"category\": \"fruit\",\n                    \"quantity\": 5,\n                    \"unit\": \"pcs\",\n                    \"purchaseDate\": \"2026-02-01T14:12:29.171Z\",\n                    \"expiryDate\": \"2026-02-08T14:12:29.019Z\",\n                    \"storageType\": \"fridge\",\n                    \"consumptionCount\": 1,\n                    \"status\": \"available\",\n                    \"__v\": 0\n                },\n                {\n                    \"_id\": \"697f5f4db57364b5e4ee47ec\",\n                    \"name\": \"Spinach\",\n                    \"category\": \"vegetable\",\n                    \"quantity\": 199,\n                    \"unit\": \"g\",\n                    \"purchaseDate\": \"2026-02-01T14:12:29.171Z\",\n                    \"expiryDate\": \"2026-02-05T14:12:29.019Z\",\n                    \"storageType\": \"fridge\",\n                    \"consumptionCount\": 1,\n                    \"status\": \"available\",\n                    \"__v\": 0\n                }\n            ],\n            \"mealType\": \"lunch\",\n            \"plannedDate\": \"2026-02-01T16:05:48.261Z\",\n            \"totalCalories\": 371,\n            \"cooked\": false,\n            \"__v\": 0\n        },\n        {\n            \"_id\": \"697f79dde6c8152d18d9a291\",\n            \"name\": \"Dinner Plan\",\n            \"ingredients\": [],\n            \"mealType\": \"dinner\",\n            \"plannedDate\": \"2026-02-01T16:05:48.261Z\",\n            \"totalCalories\": 0,\n            \"cooked\": false,\n            \"__v\": 0\n        },\n        {\n            \"_id\": \"697f79dde6c8152d18d9a293\",\n            \"name\": \"Snack Plan\",\n            \"ingredients\": [],\n            \"mealType\": \"snack\",\n            \"plannedDate\": \"2026-02-01T16:05:48.261Z\",\n            \"totalCalories\": 0,\n            \"cooked\": false,\n            \"__v\": 0\n        }\n    ],\n    \"nutritionLog\": {\n        \"user\": \"697f5f4cb57364b5e4ee47c4\",\n        \"date\": \"2026-02-01T16:05:48.261Z\",\n        \"totalCaloriesPlanned\": 956,\n        \"meals\": [\n            \"697f79dce6c8152d18d9a288\",\n            \"697f79dde6c8152d18d9a28f\",\n            \"697f79dde6c8152d18d9a291\",\n            \"697f79dde6c8152d18d9a293\"\n        ],\n        \"metCalorieTarget\": false,\n        \"_id\": \"697f79dde6c8152d18d9a295\",\n        \"__v\": 0\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get Nutrition Logs",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "Get Nutrition Logs",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3001/api/mealplan/697f5f4cb57364b5e4ee47c4/logs",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3001",
+              "path": [
+                "api",
+                "mealplan",
+                "697f5f4cb57364b5e4ee47c4",
+                "logs"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "1287"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"507-aUpgChYWTUwr4cS8iwPb3ERQocY\""
+            },
+            {
+              "key": "Date",
+              "value": "Sun, 01 Feb 2026 16:08:00 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n    {\n        \"_id\": \"697f79dde6c8152d18d9a295\",\n        \"user\": {\n            \"_id\": \"697f5f4cb57364b5e4ee47c4\",\n            \"name\": \"Nakib Ahmed\",\n            \"location\": \"Dhaka\",\n            \"householdSize\": 4,\n            \"dietaryPreferences\": [\n                \"halal\",\n                \"low-carb\"\n            ],\n            \"dietaryRestrictions\": [\n                \"pork\",\n                \"shellfish\"\n            ],\n            \"height\": 175,\n            \"weight\": 70,\n            \"age\": 25,\n            \"__v\": 0\n        },\n        \"date\": \"2026-02-01T16:05:48.261Z\",\n        \"totalCaloriesPlanned\": 956,\n        \"meals\": [\n            {\n                \"_id\": \"697f79dce6c8152d18d9a288\",\n                \"name\": \"Breakfast Plan\",\n                \"ingredients\": [\n                    \"697f5f4db57364b5e4ee47ea\",\n                    \"697f5f4db57364b5e4ee47e0\",\n                    \"697f5f4db57364b5e4ee47e4\"\n                ],\n                \"mealType\": \"breakfast\",\n                \"plannedDate\": \"2026-02-01T16:05:48.261Z\",\n                \"totalCalories\": 585,\n                \"cooked\": false,\n                \"__v\": 0\n            },\n            {\n                \"_id\": \"697f79dde6c8152d18d9a28f\",\n                \"name\": \"Lunch Plan\",\n                \"ingredients\": [\n                    \"697f5f4db57364b5e4ee47e2\",\n                    \"697f5f4db57364b5e4ee47e8\",\n                    \"697f5f4db57364b5e4ee47ee\",\n                    \"697f5f4db57364b5e4ee47e6\",\n                    \"697f5f4db57364b5e4ee47ec\"\n                ],\n                \"mealType\": \"lunch\",\n                \"plannedDate\": \"2026-02-01T16:05:48.261Z\",\n                \"totalCalories\": 371,\n                \"cooked\": false,\n                \"__v\": 0\n            },\n            {\n                \"_id\": \"697f79dde6c8152d18d9a291\",\n                \"name\": \"Dinner Plan\",\n                \"ingredients\": [],\n                \"mealType\": \"dinner\",\n                \"plannedDate\": \"2026-02-01T16:05:48.261Z\",\n                \"totalCalories\": 0,\n                \"cooked\": false,\n                \"__v\": 0\n            },\n            {\n                \"_id\": \"697f79dde6c8152d18d9a293\",\n                \"name\": \"Snack Plan\",\n                \"ingredients\": [],\n                \"mealType\": \"snack\",\n                \"plannedDate\": \"2026-02-01T16:05:48.261Z\",\n                \"totalCalories\": 0,\n                \"cooked\": false,\n                \"__v\": 0\n            }\n        ],\n        \"metCalorieTarget\": false,\n        \"__v\": 0\n    }\n]"
+        }
+      ]
+    }
+  ]
+}
